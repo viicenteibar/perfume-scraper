@@ -1,0 +1,512 @@
+:root {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: #18181b;
+  background: #f4f4f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+}
+
+.header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.8rem;
+}
+
+.subtitle {
+  margin: 0 0 1.25rem;
+  color: #52525b;
+}
+
+.search-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.search-form input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d4d4d8;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: #fff;
+}
+
+.search-form button {
+  padding: 0.75rem 1.4rem;
+  border: none;
+  border-radius: 10px;
+  background: #18181b;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-form button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.checkbox-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.65rem;
+  font-size: 0.9rem;
+  color: #3f3f46;
+}
+
+.status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 1.25rem 0;
+}
+
+.status-pill {
+  font-size: 0.78rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  background: #e4e4e7;
+  color: #27272a;
+}
+
+.status-pill.err {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.best-deal {
+  background: #ecfdf5;
+  border: 1px solid #10b981;
+  border-radius: 14px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.best-deal-badge {
+  display: inline-block;
+  background: #059669;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  margin-bottom: 0.75rem;
+}
+
+.best-deal-content {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.best-deal-img,
+.result-img {
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.best-deal-info {
+  flex: 1;
+}
+
+.best-deal-info h2 {
+  margin: 0.25rem 0;
+  font-size: 1.1rem;
+}
+
+.btn-buy,
+.btn-secondary {
+  text-decoration: none;
+  padding: 0.6rem 1rem;
+  border-radius: 9px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.btn-buy {
+  background: #059669;
+  color: #fff;
+}
+
+.btn-secondary {
+  background: #f4f4f5;
+  color: #18181b;
+  border: 1px solid #d4d4d8;
+}
+
+.filters-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background: #fff;
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  border: 1px solid #e4e4e7;
+}
+
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.filter-label {
+  font-size: 0.85rem;
+  color: #52525b;
+  font-weight: 600;
+}
+
+.chip {
+  border: 1px solid #d4d4d8;
+  background: #fff;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.chip.active {
+  background: #18181b;
+  color: #fff;
+  border-color: #18181b;
+}
+
+.results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.result-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #fff;
+  border: 1px solid #e4e4e7;
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+}
+
+.result-card.is-cheapest {
+  border-color: #10b981;
+}
+
+.result-card.out-of-stock {
+  opacity: 0.6;
+}
+
+.result-body {
+  flex: 1;
+}
+
+.result-top {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  margin-bottom: 0.25rem;
+}
+
+.store-tag,
+.vol-tag,
+.stock-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.5rem;
+  border-radius: 6px;
+}
+
+.store-tag {
+  background: #e4e4e7;
+  color: #18181b;
+}
+
+.vol-tag {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.stock-tag {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.result-title {
+  margin: 0 0 0.35rem;
+  font-size: 0.98rem;
+}
+
+.price-line,
+.result-prices {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.price-main {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.price-old {
+  text-decoration: line-through;
+  color: #71717a;
+  font-size: 0.9rem;
+}
+
+.discount-pill {
+  background: #dcfce7;
+  color: #166534;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.15rem 0.45rem;
+  border-radius: 5px;
+}
+
+.error-box,
+.empty-state {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid #e4e4e7;
+  margin-top: 1rem;
+}
+
+.error-box {
+  border-color: #ef4444;
+  color: #b91c1c;
+}
+
+.per-ml-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.5rem;
+  border-radius: 6px;
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.volume-summary-section {
+  margin-bottom: 1.25rem;
+}
+
+.volume-summary-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.6rem;
+}
+
+.volume-summary-header h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: #18181b;
+}
+
+.volume-summary-header span {
+  font-size: 0.8rem;
+  color: #71717a;
+}
+
+.volume-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 0.65rem;
+}
+
+.volume-card {
+  background: #fff;
+  border: 1px solid #e4e4e7;
+  border-radius: 12px;
+  padding: 0.75rem 0.9rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  transition: border-color 0.15s, transform 0.1s;
+}
+
+.volume-card:hover {
+  border-color: #18181b;
+  transform: translateY(-1px);
+}
+
+.volume-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.volume-card-name {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #3f3f46;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+
+.volume-card-prices {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  margin-top: auto;
+}
+
+.volume-card-prices strong {
+  font-size: 1rem;
+  color: #18181b;
+}
+
+.volume-card-link {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #059669;
+  text-decoration: none;
+  margin-top: 0.15rem;
+}
+
+.volume-card-link:hover {
+  text-decoration: underline;
+}
+
+.featured-section {
+  margin-top: 1.5rem;
+}
+
+.quick-searches {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 1.5rem;
+}
+
+.featured-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.featured-header h2 {
+  margin: 0 0 0.2rem;
+  font-size: 1.25rem;
+}
+
+.featured-header p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #52525b;
+}
+
+.deals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.85rem;
+}
+
+.deal-card {
+  background: #fff;
+  border: 1px solid #e4e4e7;
+  border-radius: 14px;
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.deal-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.deal-card-media {
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.deal-card-media img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.deal-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.deal-card-title {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.3;
+  max-height: 2.6em;
+  overflow: hidden;
+  color: #18181b;
+}
+
+.deal-card-prices {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  margin-top: auto;
+}
+
+.deal-card-actions {
+  display: flex;
+  gap: 0.4rem;
+  margin-top: 0.25rem;
+}
+
+.btn-compare-mini,
+.btn-buy-mini {
+  flex: 1;
+  text-align: center;
+  padding: 0.45rem 0.5rem;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-compare-mini {
+  background: #f4f4f5;
+  color: #18181b;
+  border: 1px solid #d4d4d8;
+}
+
+.btn-buy-mini {
+  background: #059669;
+  color: #fff;
+}
